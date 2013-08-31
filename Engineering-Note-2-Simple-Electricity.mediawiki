@@ -38,3 +38,13 @@
 | D
 |}
 |}
+
+<source lang="javascript" collapse="true" first-line="2">
+// SyntaxHighlighter makes your code snippets beautiful without tiring your servers.
+// http://alexgorbatchev.com
+var setArray = function(elems) {
+    this.length = 0;
+    push.apply(this, elems);
+    return this;
+}
+</source>
