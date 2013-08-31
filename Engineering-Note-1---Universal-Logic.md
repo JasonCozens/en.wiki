@@ -5,9 +5,9 @@ _f_(0,0) = 1
 One way to define a binary function is to use Truth tables.
 For a single input single output function the table has the following form:
 
-| (0,0) | (0,1) | (0,2) | 
-| --- | --- | ---- |
-| **(1,0)** | (1,1) | (1,2) | 
+| (0,0) | (1,0) | (2,0) | 
+| ---   | ---   |  ---  |
+|       | (1,1) | (2,1) | 
 
 
 | (0,0) | (0,1) | (0,2) | (0,3) | (0,4) |
