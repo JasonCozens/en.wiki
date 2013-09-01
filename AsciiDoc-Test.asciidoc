@@ -1,0 +1,10 @@
+python example
+[source,python]
+----
+# i just wrote a comment in python
+# and maybe one more
+def f(x):
+    return 0
+----
+
+image::https://github.com/JasonCozens/en/blob/master/notes/T/T.png?raw=true[True]
