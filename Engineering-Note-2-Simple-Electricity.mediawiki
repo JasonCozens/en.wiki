@@ -39,7 +39,7 @@
 |}
 |}
 
-<source lang="javascript" collapse="true" first-line="2">
+```javascript
 // SyntaxHighlighter makes your code snippets beautiful without tiring your servers.
 // http://alexgorbatchev.com
 var setArray = function(elems) {
@@ -47,7 +47,7 @@ var setArray = function(elems) {
     push.apply(this, elems);
     return this;
 }
-</source>
+```
 
 <source lang="python" collapse="true">
 def And(x,y):
@@ -55,3 +55,10 @@ def And(x,y):
        return y
     return 0
 </source>
+
+```python
+def And(x,y):
+    if x == 0:
+       return y
+    return 0
+```
