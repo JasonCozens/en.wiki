@@ -1,7 +1,7 @@
 _f_(0,0) = 1
 
+![Logo.](https://github.com/JasonCozens/en/blob/master/notes/T/T.png?raw=true) 
 ![Logo.](https://github.com/JasonCozens/en/blob/master/notes/T/T.png?raw=true)
-
 ##Truth Tables
 
 One way to define a binary function is to use Truth tables.
@@ -34,6 +34,10 @@ For a single input single output function the table has the following form:
 | _f_ | 0 | 1 |
 | --- | ------ | ------ |
 |     | _f_(0) | _f_(1) |
+
+| _f_ | 0 | 1 |
+| --- | ------ | ------ |
+|     | ![Logo.](https://github.com/JasonCozens/en/blob/master/notes/T/T.png?raw=true) | _f_(1) |
 
 | _f_ | 0 | 1 |
 |---|---|---|
