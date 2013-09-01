@@ -1,5 +1,7 @@
 _f_(0,0) = 1
 
+![Logo.](https://github.com/JasonCozens/en/blob/master/notes/T/T.png?raw=true)
+
 ##Truth Tables
 
 One way to define a binary function is to use Truth tables.
