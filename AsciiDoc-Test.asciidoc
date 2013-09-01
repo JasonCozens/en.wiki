@@ -8,3 +8,10 @@ def f(x):
 ----
 
 image::https://github.com/JasonCozens/en/blob/master/notes/T/T.png?raw=true[True]
+
+[width="30%",align="center"]
+|=======
+|1 |2 |A
+|3 |4 |B
+|5 |6 |C
+|=======
