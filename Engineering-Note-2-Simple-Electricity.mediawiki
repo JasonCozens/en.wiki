@@ -48,3 +48,10 @@ var setArray = function(elems) {
     return this;
 }
 </source>
+
+<source lang="python" collapse="true">
+def And(x,y):
+    if x == 0:
+       return y
+    return 0
+</source>
