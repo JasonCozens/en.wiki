@@ -1,3 +1,14 @@
+The binary system forms a significant part of modern computing systems.
+A binary system is a place value system based on two unitary values.
+The unitary values are the **b**inary
+dig **its** or bits with values 0 and 1.
+
+* F, T
+* 0, 1
+* Off, On
+* Down, Up
+* Open, Closed
+
 _f_(0,0) = 1
 
 ![Logo.](https://github.com/JasonCozens/en/blob/master/notes/T/T.png?raw=true) 
