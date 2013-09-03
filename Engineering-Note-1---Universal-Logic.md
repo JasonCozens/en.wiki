@@ -18,14 +18,11 @@ _f_(0,0) = 1
 One way to define a binary function is to use Truth tables.
 For a single input single output function the table has the following form:
 
-| _x_ | _f_ (x) |
-| --- | ---      |
-|  0  | _f_(0)   |
-|  1  | _f_(1)   |
+![Logo.](https://github.com/JasonCozens/en/blob/master/notes/tt1.f/tt1.f.png?raw=true)
 
-| (0,0) | (1,0) | (2,0) | 
-| ---   | ---   |  ---  |
-|       | (1,1) | (2,1) | 
+For a two input function the truth table is as follows:
+
+![Logo.](https://github.com/JasonCozens/en/blob/master/notes/tt2.f/tt2.f.png?raw=true)
 
 
 | (0,0)     | (1,0) | (2,0) | (3,0) | (4,0) |
