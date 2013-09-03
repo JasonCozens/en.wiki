@@ -51,3 +51,8 @@ For a two input function the truth table is as follows:
 |---|---|---|
 | 0 | _f_(0,0)  | _f_(0,1) |
 | 1 | _f_(1,0)  | _f_(1,1) |
+
+## Functions - Graphs and Algorithms
+
+There are two main ways to look at a functions as a graph or as an engine for calculating the function.
+Not all functions can be evaluated.
