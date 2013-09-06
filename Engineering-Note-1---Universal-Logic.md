@@ -56,3 +56,5 @@ For a two input function the truth table is as follows:
 
 There are two main ways to look at a functions as a graph or as an engine for calculating the function.
 Not all functions can be evaluated.
+
+## Logic Gates
