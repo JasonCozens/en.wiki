@@ -1,5 +1,5 @@
-The binary system forms a significant part of modern computing systems.
-A binary system is a place value system based on two unitary values.
+The binary system forms a significant part of the theory of modern computing systems.
+A binary system is a place value system based on two digits.
 The unitary values are the **b**inary
 dig **its** or bits with values 0 and 1.
 
