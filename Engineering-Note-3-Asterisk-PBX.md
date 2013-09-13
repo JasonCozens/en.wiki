@@ -9,6 +9,8 @@ What I was looking for was a more test driven approach.
 
 ## Call Files
 
+Call files are an easy way to generate calls in asterisk.
+
 ```ini
 Channel: SIP/400@192.168.2.210
 MaxRetries: 2
