@@ -6,3 +6,16 @@ What I was looking for was a more test driven approach.
 * Install Asterisk on Ubuntu
 * Make automated calls using Call Files
 * Make automated calls using amiOrignate.py
+
+## Call Files
+
+```ini
+Channel: SIP/400@192.168.2.210
+MaxRetries: 2
+RetryTime: 20
+WaitTime: 10
+Context: incoming
+Extension: 400
+Priority: 1
+Archive: yes
+```
