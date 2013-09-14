@@ -7,6 +7,15 @@ What I was looking for was a more test driven approach.
 * Make automated calls using Call Files
 * Make automated calls using amiOrignate.py
 
+## Install Asterisk PBX
+
+These notes are based on the book _Asterisk _the Definitive Guide Version 4__
+
+* Record Hardware/Software Configuration
+* Create a Virtual Machine
+* Install unbuntu 12.04
+* Install asterisk 11
+
 ## Call Files
 
 Call files are an easy way to generate calls in asterisk.
