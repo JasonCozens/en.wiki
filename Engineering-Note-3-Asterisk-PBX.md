@@ -25,6 +25,18 @@ These notes are based on the book _Asterisk the Definitive Guide Version 4_
 * Guest OS - Windows 7 Ultimate
 * VM - Virtual Box version 4.2.16 r86992
 
+### Create Virtual Machine
+
+* **Name and operating system**
+** Name: Asterisk03
+** Type: Linux
+** Version: Ubuntu (64 bit)
+* **Memory Size**: 2048 MB
+* **Hard drive** Create a virtual hard drive now
+* **Hard drive file type** VDI
+* **Storage on physical hard drive** Dynamically allocated
+* **File location and size** <TODO> 25GB
+
 ## Call Files
 
 Call files are an easy way to generate calls in asterisk.
