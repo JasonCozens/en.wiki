@@ -9,7 +9,7 @@ What I was looking for was a more test driven approach.
 
 ## Install Asterisk PBX
 
-These notes are based on the book _Asterisk the Definitive Guide Version 4_
+These notes are based on the book _Asterisk the Definitive Guide Edition 4_
 
 * Record Hardware/Software Configuration
 * Create a Virtual Machine
@@ -36,6 +36,24 @@ These notes are based on the book _Asterisk the Definitive Guide Version 4_
 * **Hard drive file type** VDI
 * **Storage on physical hard drive** Dynamically allocated
 * **File location and size** <TODO> 25GB
+
+* Set network to Bridged Adapter
+
+### Install unbuntu 12.04
+
+* Start VM Asterisk03
+* Select start-up disk
+** ubuntu-12.04.3-server=amd64.iso
+* Following instructions in the book.
+
+### Install Asterisk
+
+Stop at:
+
+```bash
+$ sudo mkdir -p /etc/asterisk
+$ sudo chown asteriskpbx:asteriskpbx /etc/asterisk
+```
 
 ## Call Files
 
