@@ -9,7 +9,7 @@ What I was looking for was a more test driven approach.
 
 ## Install Asterisk PBX
 
-These notes are based on the book _Asterisk _the Definitive Guide Version 4__
+These notes are based on the book _Asterisk the Definitive Guide Version 4_
 
 * Record Hardware/Software Configuration
 * Create a Virtual Machine
