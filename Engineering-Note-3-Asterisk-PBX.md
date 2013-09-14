@@ -16,6 +16,15 @@ These notes are based on the book _Asterisk the Definitive Guide Version 4_
 * Install unbuntu 12.04
 * Install asterisk 11
 
+### Initial Configuration
+
+* Hardware
+** Intel Core i5
+** 6 GB Ram
+** HDD - not SSD
+* Guest OS - Windows 7 Ultimate
+* VM - Virtual Box version 4.2.16 r86992
+
 ## Call Files
 
 Call files are an easy way to generate calls in asterisk.
