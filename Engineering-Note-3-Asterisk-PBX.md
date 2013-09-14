@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 These notes were started following my experience of learning asterisk.
 Asterisk is an open source pbx, that is a communication platform.
 It seemed to take a long time before I could do anything.
