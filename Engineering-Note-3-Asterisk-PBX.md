@@ -30,9 +30,9 @@ These notes are based on the book _Asterisk the Definitive Guide Edition 4_
 ### Create Virtual Machine
 
 * **Name and operating system**
-** Name: Asterisk03
-** Type: Linux
-** Version: Ubuntu (64 bit)
+ * Name: Asterisk03
+ * Type: Linux
+ * Version: Ubuntu (64 bit)
 * **Memory Size**: 2048 MB
 * **Hard drive** Create a virtual hard drive now
 * **Hard drive file type** VDI
@@ -51,8 +51,8 @@ These notes are based on the book _Asterisk the Definitive Guide Edition 4_
 Install VM additions
 
 * In Viirual Box
-** sudo apt-get install dkms
-** sudo apt-get install virtualbox-guest-additions
+ * sudo apt-get install dkms
+ * sudo apt-get install virtualbox-guest-additions
 
 ### Install Asterisk
 
