@@ -54,6 +54,10 @@ Install VM additions
  * sudo apt-get install dkms
  * sudo apt-get install virtualbox-guest-additions
 
+To use shared folders:
+
+* sudo apt-get install virtualbox-ose-guest-utils
+
 ### Install Asterisk
 
 Stop at:
