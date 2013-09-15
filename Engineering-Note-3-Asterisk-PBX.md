@@ -73,6 +73,12 @@ $ sudo mkdir -p /etc/asterisk
 $ sudo chown asteriskpbx:asteriskpbx /etc/asterisk
 ```
 
+#### Start Asterisk
+
+```bash
+$ asterisk -c
+```
+
 ## Call Files
 
 Call files are an easy way to generate calls in asterisk.
