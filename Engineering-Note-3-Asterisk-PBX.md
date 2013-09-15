@@ -79,6 +79,10 @@ $ sudo chown asteriskpbx:asteriskpbx /etc/asterisk
 $ asterisk -c
 ```
 
+The top line will read:
+
+
+
 ## Call Files
 
 Call files are an easy way to generate calls in asterisk.
