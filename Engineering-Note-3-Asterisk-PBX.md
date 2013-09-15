@@ -50,7 +50,9 @@ These notes are based on the book _Asterisk the Definitive Guide Edition 4_
 
 Install VM additions
 
- In Viirual Box
+* In Viirual Box
+** sudo apt-get install dkms
+** sudo apt-get install virtualbox-guest-additions
 
 ### Install Asterisk
 
