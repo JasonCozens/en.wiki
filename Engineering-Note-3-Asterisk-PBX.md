@@ -5,6 +5,12 @@ Asterisk is an open source pbx, that is a communication platform.
 It seemed to take a long time before I could do anything.
 What I was looking for was a more test driven approach.
 
+## Setting Up a Development Environment
+
+* Host Windows 7
+* VM 1 - Asterisk01 Ubuntu 12.04 + GUI
+* VM 2 - Asetrisk03 Ubuntu 12.04
+
 * Install Asterisk on Ubuntu
 * Make automated calls using Call Files
 * Make automated calls using amiOrignate.py
