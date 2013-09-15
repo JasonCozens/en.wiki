@@ -48,6 +48,10 @@ These notes are based on the book _Asterisk the Definitive Guide Edition 4_
 ** ubuntu-12.04.3-server=amd64.iso
 * Following instructions in the book.
 
+Install VM additions
+
+ In Viirual Box
+
 ### Install Asterisk
 
 Stop at:
