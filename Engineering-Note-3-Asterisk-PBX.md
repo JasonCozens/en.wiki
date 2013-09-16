@@ -11,6 +11,8 @@ What I was looking for was a more test driven approach.
 * VM 1 - Asterisk01 Ubuntu 12.04 + GUI
 * VM 2 - Asetrisk03 Ubuntu 12.04
 
+## Starting with Asterisk
+
 * Install Asterisk on Ubuntu
 * Make automated calls using Call Files
 * Make automated calls using amiOrignate.py
