@@ -99,3 +99,9 @@ Extension: 400
 Priority: 1
 Archive: yes
 ```
+
+## The Dial Application
+
+```text
+    Dial(<device>,[timeout],[options],[url])
+```
