@@ -105,3 +105,9 @@ Archive: yes
 ```text
     Dial(<device>,[timeout],[options],[url])
 ```
+
+## OriginateAmi
+
+```text
+./amioriginate.py -u hello -p world -c cdrtest -e 111 -P 1 SIP/111@192.168.2.210
+```
