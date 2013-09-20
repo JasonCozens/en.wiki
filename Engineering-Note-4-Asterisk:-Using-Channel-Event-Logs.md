@@ -1,0 +1,1 @@
+CEL of Channel Event Logs are a logging application for asterisk.
