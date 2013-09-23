@@ -111,3 +111,12 @@ Archive: yes
 ```text
 ./amioriginate.py -u hello -p world -c cdrtest -e 111 -P 1 SIP/111@192.168.2.210
 ```
+
+## Web Services
+
+## .NET Integration
+
+* The SYNSIP .Net API
+ * http://www.synsip.eu/index.php?page=net-api-for-asterisk
+
+## Callback
