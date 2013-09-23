@@ -9,4 +9,4 @@
  * <code>awk</code>
 ## *nix Compound Commands
 * List text files ini unix:
- * find . -type f -exec file {} + | grep ASCII
+ * <code>find . -type f -exec file {} + | grep ASCII</code>
