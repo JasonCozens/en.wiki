@@ -83,7 +83,17 @@ $ asterisk -c
 
 The top line will read:
 
+## Asterisk Programming / APIs
+Asterisk currently includes a total of eight interfaces:
 
+1. The internal C language interfaces
+1. The Dialplan scripting language(s)
+1. The Asterisk Gateway Interface (AGI)
+1. The Asterisk Manager Interface (AMI)
+1. The External IVR interface / protocol
+1. The Asterisk Command Line Interface (CLI)
+1. The outgoing call file spool
+1. The Asterisk configuration files
 
 ## Call Files
 
