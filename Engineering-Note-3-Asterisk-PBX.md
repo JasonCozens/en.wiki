@@ -95,6 +95,19 @@ Asterisk currently includes a total of eight interfaces:
 1. The outgoing call file spool
 1. The Asterisk configuration files
 
+## The Dialplan
+
+```text
+exten => <exten>,<priority>,<application>
+    same => <priority>,<application>
+    same => <priority>,<application>
+```
+Following this forma the priorty of the first line will always be 1:
+```text
+exten => <exten>,1,<application>
+    same => <priority>,<application>
+    same => <priority>,<application>
+```
 ## Call Files
 
 Call files are an easy way to generate calls in asterisk.
