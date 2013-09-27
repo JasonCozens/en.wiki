@@ -108,6 +108,10 @@ exten => <exten>,1,<application>
     same => <priority>,<application>
     same => <priority>,<application>
 ```
+### Dial() Application
+```text
+Dial(<devices>,<timeout>,<options>,<url>)
+```
 ## Call Files
 
 Call files are an easy way to generate calls in asterisk.
