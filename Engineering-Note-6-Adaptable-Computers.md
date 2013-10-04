@@ -3,11 +3,11 @@ It would be ready when you needed it.
 The computer would take on changes as new technologies are developed.
 It's power would continue to increase without discarding the data
 and functionality you wanted to keep.
-
 The computers architecture would adapt to the problems it faced
 and to the environment it found itself in.
-Let's call this computer an adaptable computer and look at how
-to reason about its design.
+
+Let's call this computer type of computer an adaptable computer and look at how
+to reason about their design.
 
 
 ## The Imagination (Algebra)
