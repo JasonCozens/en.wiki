@@ -12,7 +12,8 @@ The Imagination is not perfect but it will allow us to get going.
 In The Imagination everything is an Idea.
 There is only one concrete idea and that is I.
 I is the concept of self.
-What is interesting is that as we progress I will become redundant.
+What is interesting is that as we progress I can become anything
+and eventually I will become redundant.
 
 ## Syntax
 
