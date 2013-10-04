@@ -1,6 +1,7 @@
 Imagine as a child having a computer that would adapt to your needs as you grew.
 It would be ready when you needed it.
-It's power would continue to increase with discarding the data you wanted to keep.
+It's power would continue to increase with out discarding the data
+and functionality you wanted to keep.
 
 ## The Imagination (Algebra)
 
