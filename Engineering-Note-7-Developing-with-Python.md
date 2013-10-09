@@ -22,6 +22,13 @@ class ExampleTest(unittest.TestCase):
 
     def test_fail(self):
         self.assertEqual(0, 0)
+
+if __name__ == "__main__":
+    run
+```
+
+```bash
+$ run_tests.py
 ```
 
 ## Dependency Injection
