@@ -104,6 +104,7 @@ exten => <exten>,<priority>,<application>
 ```
 Following this forma the priorty of the first line will always be 1:
 ```text
+[<context>]
 exten => <exten>,1,<application>
     same => <priority>,<application>
     same => <priority>,<application>
@@ -111,6 +112,15 @@ exten => <exten>,1,<application>
 ### Dial() Application
 ```text
 Dial(<devices>,<timeout>,<options>,<url>)
+```
+
+```text
+[answerphone]
+exten => _X.,1.NoOp()
+    same => n,Wait(5)
+    same => n,Answer()
+    same => n,Wait()
+    same => n,Hangup()
 ```
 ## Call Files
 
