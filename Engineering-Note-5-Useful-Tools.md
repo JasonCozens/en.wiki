@@ -38,3 +38,7 @@ f2.txt
 f3.txt
 f4.txt
 ```
+
+```powershell
+ls */* | Sort Name -Unique | Select Name
+```
