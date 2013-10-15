@@ -13,6 +13,7 @@
 ## *nix Compound Commands
 * List text files ini unix:
  * <code>find . -type f -exec file {} + | grep ASCII</code>
+
 ## Linux Daemons
 * /etc/init.d
 
