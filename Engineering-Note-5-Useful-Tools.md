@@ -15,3 +15,26 @@
  * <code>find . -type f -exec file {} + | grep ASCII</code>
 ## Linux Daemons
 * /etc/init.d
+
+## PowerShell
+
+Given a set of directories containing different numbers of files get the a list of all the file names.
+
+* Dir1
+ * f1.txt
+ * f2.txt
+* Dir2
+ * f1.txt
+ * f3.txt
+* Dir3
+ * f2.txt
+ * f4.txt
+
+Output:
+
+```powershell
+f1.txt
+f2.txt
+f3.txt
+f4.txt
+```
