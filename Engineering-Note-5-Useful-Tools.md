@@ -51,3 +51,9 @@ Create a single directroy.
 ```powershell
 $ New-Item DirectoryName -ItemType Directory
 ```
+
+Create Several Directories:
+
+```powershell
+$ New-Item D1,D2,D3,D4 -ItemType Directory
+```
