@@ -43,3 +43,11 @@ f4.txt
 ```powershell
 ls */* | Sort Name -Unique | Select Name
 ```
+
+### Directory Management
+
+Create a single directroy.
+
+```powershell
+$ New-Item DirectoryName -ItemType Directory
+```
