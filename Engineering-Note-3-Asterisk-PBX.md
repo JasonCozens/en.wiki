@@ -109,6 +109,17 @@ exten => <exten>,1,<application>
     same => <priority>,<application>
     same => <priority>,<application>
 ```
+
+### Dial Plan 1.
+```text
+[inbound]
+exten => <exten>,1,NoOp()
+    same => n,Answer()
+    same => n,Wait(5)
+    same => n,HangUp()
+```
+
+
 ### Dial() Application
 ```text
 Dial(<devices>,<timeout>,<options>,<url>)
