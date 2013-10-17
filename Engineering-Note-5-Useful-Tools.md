@@ -19,6 +19,14 @@
 
 ## PowerShell
 
+### Data Structures
+
+Arrays:
+
+```powershell
+$ $Directories = D1,D2,D3
+```
+
 Given a set of directories containing different numbers of files get the a list of all the file names.
 
 * Dir1
