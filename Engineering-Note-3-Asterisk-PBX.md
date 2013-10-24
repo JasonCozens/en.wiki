@@ -103,6 +103,13 @@ channel originate SIP/111@localhost extension 1004@pbx_config
 
 ## The Dialplan
 
+### Four Main Concepts
+
+1. Contexts
+1. Extensions
+1. Priorities
+1. Applications
+
 ```text
 exten => <exten>,<priority>,<application>
     same => <priority>,<application>
