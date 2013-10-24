@@ -95,6 +95,12 @@ Asterisk currently includes a total of eight interfaces:
 1. The outgoing call file spool
 1. The Asterisk configuration files
 
+## The CLI - Command Line Interface
+
+```text
+channel originate SIP/111@localhost extension 1004@pbx_config
+```
+
 ## The Dialplan
 
 ```text
