@@ -83,6 +83,12 @@ $ asterisk -c
 
 The top line will read:
 
+## Adding A New Module
+
+* Install the new module using apt-get etc.
+* Run make menuselect
+* Run make install
+
 ## Asterisk Programming / APIs
 Asterisk currently includes a total of eight interfaces:
 
