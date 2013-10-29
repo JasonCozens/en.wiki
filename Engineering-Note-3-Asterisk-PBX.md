@@ -187,3 +187,5 @@ Archive: yes
  * http://www.synsip.eu/index.php?page=net-api-for-asterisk
 
 ## Callback
+
+## Calendar Integration
