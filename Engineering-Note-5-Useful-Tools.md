@@ -19,6 +19,12 @@
 
 ## PowerShell
 
+### Directory Listing
+
+```powershell
+Get-ChildItem -Recurse | ?{ $_.PSIsContainer} | Select-Object FullName
+```
+
 ### Data Structures
 
 Arrays:
