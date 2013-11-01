@@ -4,7 +4,7 @@ Builds are the Cinderellas of the software world. We all have to use them but th
 
 ### Running msbuild
 
-* /versbosity (/v)
+* /verbosity (/v)
  * q - quiet
  * m - minimal
  * n - normal
