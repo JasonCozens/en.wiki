@@ -173,7 +173,20 @@ Archive: yes
     Dial(<device>,[timeout],[options],[url])
 ```
 
-## OriginateAmi
+## AMI - Asterisk Management Interface
+
+```text
+$ telnet 127.0.0.1 5038
+. . .
+Asterisk Call Manager/1.3
+Action: Login
+Username: starpy
+Secret: St4rpy
+
+Response: Success
+Message: Authentication accepted
+```
+### OriginateAmi
 
 ```text
 ./amioriginate.py -u hello -p world -c cdrtest -e 111 -P 1 SIP/111@192.168.2.210
