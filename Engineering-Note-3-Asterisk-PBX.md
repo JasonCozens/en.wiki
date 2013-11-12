@@ -185,6 +185,10 @@ Secret: St4rpy
 
 Response: Success
 Message: Authentication accepted
+
+Event: FullyBooted
+Privilege: system,all
+Status: Fully Booted
 ```
 ### OriginateAmi
 
