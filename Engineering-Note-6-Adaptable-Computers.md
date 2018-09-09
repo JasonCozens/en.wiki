@@ -1,13 +1,13 @@
 Imagine as a child having a computer that would adapt to your needs as you grew.
-It would be ready when you needed it.
+It would be ready whenever you needed it.
 The computer would take on changes as new technologies are developed.
 It's power would continue to increase without discarding the data
 and functionality you wanted to keep.
-The computers architecture would adapt to the problems it faced
-and to the environment it found itself in.
+The computer's architecture would adapt to the problems it faced
+and to the environments it found itself in.
 
-Let's call this computer type of computer an adaptable computer and look at how
-to reason about their design.
+Let's call this type of computer an adaptable computer and then look at how
+to reason about the design of such systems.
 
 
 ## The Imagination (Algebra)
